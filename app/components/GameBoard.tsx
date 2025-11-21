@@ -104,7 +104,7 @@ export default function GameBoard(){
         {won && (
             <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-70">
                 <div className="bg-white p-10 rounded-2xl shadow-2xl text-center">
-                    <p className="text-5xl font-extrabold text-green-600 mb-6">
+                    <p className="text-2xl md:text-5xl font-extrabold text-green-600 mb-6">
                         🎉 CONGRATULATIONS! 🎉
                     </p>
                     <p className="text-2xl text-gray-700 mb-6">
